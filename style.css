@@ -1,0 +1,42 @@
+body{
+    background:linear-gradient(to bottom, white, bisque) ;
+
+}
+
+h1{
+    color: crimson;
+    text-shadow: 5px 5px 5px yellow;
+    text-align: center;
+    border-color: grey;
+    border-radius: 5px;
+    border-style: solid;
+    border-top: 2px solid black;
+    border-width: 10px;
+    padding: 5px;
+    background-color: bisque;
+}
+h1:hover{
+    box-shadow: 5px 5px 5px palegoldenrod;
+}
+
+h2{
+    color: darkblue;
+    text-shadow: 1px 1px 1px grey;
+    
+    border-color: black;
+    border-radius: 2px;
+    border-style: ridge;
+    border-top: 2px solid black;
+    border-width: 4pxpx;
+    padding: 5px;
+    background-color: lightslategray;
+}
+
+a:link{
+    color:seagreen;
+}
+a:hover{
+    color: orangered;
+}
+
+
